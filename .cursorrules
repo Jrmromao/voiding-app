@@ -1,0 +1,16 @@
+# Antigravity Rules
+
+This file contains rules and preferences for the Antigravity AI assistant.
+
+## Project Preferences
+- **Framework**: React Native (Expo)
+- **Language**: TypeScript
+- **Styling**: NativeWind (Tailwind CSS) or StyleSheet (User to confirm)
+
+## Assistant Behaviors
+- Always use absolute paths.
+- Prioritize clean, readable code.
+- Follow React Native best practices.
+
+## User Specific Rules
+(Add your specific rules here)
