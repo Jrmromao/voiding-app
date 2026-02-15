@@ -5,25 +5,37 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const primary = '#eebd2b';
+const backgroundLight = '#f8f7f6';
+const backgroundDark = '#221d10';
+const textLight = '#181611';
+const textDark = '#ffffff';
+const textSecondary = '#897f61';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: textLight,
+    background: backgroundLight,
+    tint: primary,
+    icon: textSecondary,
+    tabIconDefault: textSecondary,
+    tabIconSelected: primary,
+    card: '#ffffff',
+    border: 'rgba(0,0,0,0.05)',
+    primary: primary,
+    secondaryText: textSecondary,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: textDark,
+    background: backgroundDark,
+    tint: primary,
+    icon: textSecondary,
+    tabIconDefault: '#897f61',
+    tabIconSelected: primary,
+    card: '#2d281a',
+    border: 'rgba(255,255,255,0.05)',
+    primary: primary,
+    secondaryText: textSecondary,
   },
 };
 

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>v0 Weekly Trends</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eca713",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221c10",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-shadow {
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181611] dark:text-white antialiased">
+<div class="relative flex h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Header -->
+<header class="flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-10 px-6 py-4 justify-between">
+<div class="flex size-10 items-center justify-center rounded-full bg-white dark:bg-white/10 ios-shadow">
+<span class="material-symbols-outlined text-primary text-[22px]">account_circle</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-2">Weekly Trends</h2>
+<div class="flex size-10 items-center justify-center rounded-full bg-white dark:bg-white/10 ios-shadow">
+<span class="material-symbols-outlined text-[#897d61] text-[22px]">settings</span>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Navigation Tabs -->
+<div class="px-6 py-2">
+<div class="flex bg-white dark:bg-white/5 rounded-xl p-1 ios-shadow">
+<a class="flex-1 flex items-center justify-center py-2 text-sm font-semibold text-[#897d61] dark:text-gray-400" href="#">Day</a>
+<a class="flex-1 flex items-center justify-center py-2 text-sm font-bold bg-primary text-white rounded-lg shadow-sm" href="#">Week</a>
+<a class="flex-1 flex items-center justify-center py-2 text-sm font-semibold text-[#897d61] dark:text-gray-400" href="#">Month</a>
+</div>
+</div>
+<!-- Hydration Insights Section -->
+<section class="mt-4">
+<div class="px-6 flex items-baseline justify-between">
+<h3 class="text-xl font-bold tracking-tight">Hydration</h3>
+<span class="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded-full uppercase tracking-wider">Goal Met</span>
+</div>
+<div class="p-6">
+<div class="bg-white dark:bg-white/5 rounded-2xl p-6 ios-shadow flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<p class="text-primary text-sm font-bold tracking-wide uppercase">Average Intake</p>
+<div class="flex items-baseline gap-2">
+<h4 class="text-4xl font-extrabold tracking-tight">64<span class="text-lg font-bold ml-1 text-[#897d61]">oz</span></h4>
+<p class="text-[#078812] text-sm font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+                                    15%
+                                </p>
+</div>
+<p class="text-[#897d61] text-xs font-medium">Oct 12 - Oct 18, 2023</p>
+</div>
+<!-- Bar Chart -->
+<div class="grid grid-cols-7 gap-3 items-end h-40 px-1">
+<!-- Mon -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-primary/20 dark:bg-primary/10 w-full rounded-t-full transition-all duration-300" style="height: 70%;"></div>
+<span class="text-[11px] font-bold text-[#897d61]">M</span>
+</div>
+<!-- Tue -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-primary/20 dark:bg-primary/10 w-full rounded-t-full" style="height: 55%;"></div>
+<span class="text-[11px] font-bold text-[#897d61]">T</span>
+</div>
+<!-- Wed -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-primary w-full rounded-t-full shadow-[0_4px_12px_rgba(236,167,19,0.3)]" style="height: 90%;"></div>
+<span class="text-[11px] font-bold text-primary">W</span>
+</div>
+<!-- Thu -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-primary/20 dark:bg-primary/10 w-full rounded-t-full" style="height: 75%;"></div>
+<span class="text-[11px] font-bold text-[#897d61]">T</span>
+</div>
+<!-- Fri -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-primary/20 dark:bg-primary/10 w-full rounded-t-full" style="height: 65%;"></div>
+<span class="text-[11px] font-bold text-[#897d61]">F</span>
+</div>
+<!-- Sat -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-primary/20 dark:bg-primary/10 w-full rounded-t-full" style="height: 85%;"></div>
+<span class="text-[11px] font-bold text-[#897d61]">S</span>
+</div>
+<!-- Sun -->
+<div class="flex flex-col items-center gap-2 group">
+<div class="bg-gray-100 dark:bg-white/5 w-full rounded-t-full border-t border-dashed border-[#897d61]/30" style="height: 30%;"></div>
+<span class="text-[11px] font-bold text-[#897d61]">S</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Insights / Voiding Section -->
+<section class="mt-2">
+<div class="px-6">
+<h3 class="text-xl font-bold tracking-tight">AI Voiding Insights</h3>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<!-- Voiding Card -->
+<div class="flex items-center justify-between gap-4 rounded-2xl bg-white dark:bg-white/5 p-5 ios-shadow">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-[18px] fill-current">auto_awesome</span>
+<p class="text-[#897d61] dark:text-gray-400 text-xs font-bold uppercase tracking-wider">Frequency</p>
+</div>
+<p class="text-2xl font-extrabold leading-tight">24 Total Voids</p>
+<p class="text-[#897d61] dark:text-gray-400 text-sm font-medium">3.4 avg per day</p>
+<button class="mt-3 flex items-center justify-center rounded-lg h-9 px-4 bg-primary/10 text-primary text-sm font-bold w-fit transition-colors hover:bg-primary/20">
+<span>View Details</span>
+</button>
+</div>
+<div class="h-24 w-24 bg-gradient-to-br from-primary/10 to-primary/30 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl opacity-50">water_drop</span>
+</div>
+</div>
+<!-- Simplified Insight Card -->
+<div class="bg-[#221c10] text-white rounded-2xl p-5 ios-shadow flex items-start gap-4">
+<div class="bg-primary rounded-full p-2 flex shrink-0">
+<span class="material-symbols-outlined text-white text-xl">tips_and_updates</span>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-sm font-bold">Optimal Balance</p>
+<p class="text-xs text-gray-300 leading-relaxed font-medium">Your hydration timing matches your natural cycle this week. Great consistency!</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-[#e6e2db]/50 dark:border-white/10 px-6 py-2 pb-8 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[#897d61] dark:text-gray-400 group-hover:text-primary transition-colors">home</span>
+<span class="text-[10px] font-bold text-[#897d61] dark:text-gray-400">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-primary fill-current">bar_chart</span>
+<span class="text-[10px] font-bold text-primary">Trends</span>
+</a>
+<div class="flex flex-col items-center -mt-8">
+<button class="bg-primary size-14 rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/30 ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[#897d61] dark:text-gray-400 group-hover:text-primary transition-colors">opacity</span>
+<span class="text-[10px] font-bold text-[#897d61] dark:text-gray-400">Log</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[#897d61] dark:text-gray-400 group-hover:text-primary transition-colors">history</span>
+<span class="text-[10px] font-bold text-[#897d61] dark:text-gray-400">History</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,23 +1,30 @@
 {
   "expo": {
-    "name": "voiding-app",
+    "name": "Voiding",
     "slug": "voiding-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "voidingapp",
     "userInterfaceStyle": "automatic",
+    "privacyPolicyUrl": "https://voiding.app/privacy",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.voidingapp.clinical",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "We need access to sync your hydration data with Apple Health.",
+        "NSHealthUpdateUsageDescription": "We need permission to save your water intake to Apple Health.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#eebd2b",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "package": "com.voidingapp.clinical",
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
@@ -33,9 +40,30 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#eebd2b",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#eebd2b"
+          }
+        }
+      ],
+      "expo-font",
+      "expo-mail-composer",
+      "@react-native-community/datetimepicker",
+      "react-native-health-connect",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26,
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "kotlinVersion": "1.9.23",
+            "extraMavenRepos": [
+              "https://www.jitpack.io"
+            ]
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
           }
         }
       ]
@@ -43,6 +71,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "59a3ae09-7977-4601-8f91-ec62579fcd6c"
+      }
     }
   }
 }

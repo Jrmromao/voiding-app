@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>v0 AI Recording Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eebd2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#0A0C10", // Custom Deep Navy for premium feel
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ai-pulse-outer {
+            box-shadow: 0 0 40px rgba(238, 189, 43, 0.15);
+        }
+        .ai-pulse-inner {
+            box-shadow: 0 0 60px rgba(238, 189, 43, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[480px] mx-auto border-x border-white/5 bg-background-light dark:bg-background-dark">
+<!-- Top Navigation -->
+<div class="flex items-center p-4 justify-between">
+<div class="text-white/60 flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl">close</span>
+</div>
+<h2 class="text-white text-sm font-medium leading-tight tracking-[0.1em] uppercase flex-1 text-center pr-12">AI Recording</h2>
+</div>
+<!-- Instructional Header -->
+<div class="px-8 pt-8 text-center">
+<h3 class="text-white tracking-tight text-2xl font-semibold leading-snug">Position phone near water source</h3>
+<p class="text-white/40 text-sm mt-3 font-normal">AI is analyzing acoustic hydration patterns</p>
+</div>
+<!-- Central Recording Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-4">
+<!-- Pulsing AI Visualizer -->
+<div class="relative flex items-center justify-center">
+<!-- Outer Ring Layer 1 -->
+<div class="absolute w-72 h-72 rounded-full border border-primary/10 ai-pulse-outer"></div>
+<!-- Outer Ring Layer 2 -->
+<div class="absolute w-64 h-64 rounded-full border border-primary/20"></div>
+<!-- Main Pulse Core -->
+<div class="relative flex items-center justify-center w-48 h-48 rounded-full border-2 border-primary ai-pulse-inner">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-2">mic_none</span>
+<div class="flex gap-1 h-8 items-center">
+<div class="w-1 h-3 bg-primary rounded-full"></div>
+<div class="w-1 h-6 bg-primary rounded-full"></div>
+<div class="w-1 h-4 bg-primary rounded-full"></div>
+<div class="w-1 h-7 bg-primary rounded-full"></div>
+<div class="w-1 h-2 bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Discreet Timer Component -->
+<div class="mt-16 flex gap-3">
+<div class="flex flex-col items-center">
+<div class="flex h-12 w-16 items-center justify-center rounded-xl bg-white/5 border border-white/10">
+<p class="text-white text-xl font-bold tracking-tight">00</p>
+</div>
+<p class="text-white/30 text-[10px] uppercase tracking-widest mt-2">Min</p>
+</div>
+<div class="flex items-center text-white/20 pb-6 text-xl">:</div>
+<div class="flex flex-col items-center">
+<div class="flex h-12 w-16 items-center justify-center rounded-xl bg-white/5 border border-white/10">
+<p class="text-white text-xl font-bold tracking-tight">12</p>
+</div>
+<p class="text-white/30 text-[10px] uppercase tracking-widest mt-2">Sec</p>
+</div>
+</div>
+</div>
+<!-- Placeholder Image Context (Simulating blurred background or context) -->
+<div class="hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Abstract dark navy flowing liquid background with subtle gold hints" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6zM1NwLFwAVCZd4JTGke_EXIPs9Q73wVsq9ftEVIudoS5RPjLB0xhsomA5QpAeqhG9RXM8wcNb7yIMw8alXNfXWUFHHWyDSxc4S6WKMNaIIKz5NcUqIxCE64bzdFQf3rEjzpm4rc5lIG0HPPmncOXqaCo6DmROj1eWxyivcjiL0DRmXhhSak__dQrIwW3N6p-FvJpnzg6uYJb_ePRS9lzbfb8iK4ukEAIIA7UdLubsmeC6KPTt3HlhW68DQYY-UEG1jtpGa_Z7LY");'>
+</div>
+</div>
+<!-- Button Group Actions -->
+<div class="p-6 mb-8">
+<div class="flex flex-col gap-3">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.05em] uppercase transition-transform active:scale-95">
+<span class="truncate">Finish Recording</span>
+</button>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-transparent border border-white/10 text-white/60 text-base font-medium leading-normal tracking-wide transition-colors hover:bg-white/5 active:scale-95">
+<span class="truncate">Cancel</span>
+</button>
+</div>
+</div>
+<!-- iOS Bottom Indicator Mock -->
+<div class="flex justify-center pb-2">
+<div class="w-32 h-1 bg-white/20 rounded-full"></div>
+</div>
+</div>
+</body></html>

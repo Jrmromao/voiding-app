@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>v0 Log &amp; Hydration Input</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4b734",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221c10",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#181611] dark:text-white transition-colors duration-300">
+<div class="relative flex h-screen max-w-[430px] mx-auto flex-col overflow-x-hidden shadow-2xl bg-white dark:bg-background-dark">
+<!-- Top Navigation -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div aria-label="Go back" class="text-[#181611] dark:text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</div>
+<h2 class="text-[#181611] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Log Result</h2>
+</div>
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- AI Analysis Result Card -->
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] bg-white dark:bg-[#2d2618] border border-[#f5f3f0] dark:border-[#3d3321]">
+<!-- Image with AI Overlay -->
+<div class="relative w-full aspect-video rounded-t-xl overflow-hidden">
+<div class="absolute inset-0 bg-center bg-no-repeat bg-cover" data-alt="Modern minimalist interior bathroom with warm lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_suifcustVzW7RnKclViKrata-YqWJlzO0WYp43oPUw8D2Y9vh4l9YA_uprzqNbJuh1oQ8zmbNGBt2E7Ub_fXvUTOFq_BKikQ7WZbxTS_fM_A0t18er3KPzJrb0VBybpaYpEVFqsjX9Qp8E0kKWLI1Z4qZGQhfR-wapgeL-7VweqnOYrevSEYLf-E4XWaJS8KJUTQ0-oqdozC9M0s8eF6Y8Apm4CTX6nP19HalmSIWDM2qYhGP0HBWKf2Eei_lF7RNQc7ilZPiws");'>
+</div>
+<div class="absolute top-4 left-4 bg-primary/90 text-[#181611] px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                            AI ANALYZED
+                        </div>
+</div>
+<!-- Content -->
+<div class="flex w-full flex-col gap-1 p-6">
+<p class="text-[#8a7d60] dark:text-[#b0a48a] text-sm font-semibold uppercase tracking-wider">Estimated Volume</p>
+<div class="flex items-baseline gap-2 mb-4">
+<p class="text-[#181611] dark:text-white text-5xl font-extrabold leading-tight tracking-[-0.015em]">350</p>
+<p class="text-[#8a7d60] dark:text-[#b0a48a] text-xl font-medium">ml</p>
+</div>
+<div class="flex items-center gap-3 mt-2">
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-full h-14 bg-primary text-[#181611] text-base font-bold transition-transform active:scale-95 shadow-md">
+<span class="truncate">Confirm Result</span>
+</button>
+<button class="flex size-14 cursor-pointer items-center justify-center rounded-full bg-[#f5f3f0] dark:bg-[#3d3321] text-[#181611] dark:text-white transition-transform active:scale-95">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Add Water Section -->
+<div class="mt-4">
+<div class="flex items-center justify-between px-6 pb-2 pt-4">
+<h3 class="text-[#181611] dark:text-white text-xl font-extrabold leading-tight tracking-[-0.015em]">Quick Add Water</h3>
+<span class="material-symbols-outlined text-[#8a7d60] text-xl">info</span>
+</div>
+<div class="flex gap-3 p-4 px-6 flex-wrap">
+<button class="flex flex-1 min-w-[100px] h-14 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#2d2618] border border-[#f5f3f0] dark:border-[#3d3321] shadow-sm active:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary fill-icon text-lg">water_drop</span>
+<p class="text-[#181611] dark:text-white text-sm font-bold">250ml</p>
+</button>
+<button class="flex flex-1 min-w-[100px] h-14 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#2d2618] border border-[#f5f3f0] dark:border-[#3d3321] shadow-sm active:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary fill-icon text-lg">water_drop</span>
+<p class="text-[#181611] dark:text-white text-sm font-bold">500ml</p>
+</button>
+<button class="flex flex-1 min-w-[100px] h-14 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#2d2618] border border-[#f5f3f0] dark:border-[#3d3321] shadow-sm active:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary fill-icon text-lg">water_drop</span>
+<p class="text-[#181611] dark:text-white text-sm font-bold">750ml</p>
+</button>
+</div>
+</div>
+<!-- Tip Section -->
+<div class="px-6 mt-4">
+<div class="bg-primary/10 dark:bg-primary/5 rounded-2xl p-4 flex gap-4 items-center border border-primary/20">
+<div class="bg-primary p-2 rounded-full">
+<span class="material-symbols-outlined text-[#181611] text-xl">lightbulb</span>
+</div>
+<p class="text-[#8a7d60] dark:text-[#b0a48a] text-sm leading-snug">
+                        Hydrating after voiding helps maintain a healthy bladder cycle. Aim for 2.5L today.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 w-full max-w-[430px] border-t border-[#f5f3f0] dark:border-[#3d3321] bg-white/80 dark:bg-background-dark/80 backdrop-blur-lg px-6 pb-8 pt-3 z-20">
+<div class="flex justify-between items-center">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined fill-icon text-2xl">water_drop</span>
+</div>
+<p class="text-xs font-bold tracking-[0.015em]">Log</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8a7d60] dark:text-[#b0a48a]" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">history</span>
+</div>
+<p class="text-xs font-medium tracking-[0.015em]">History</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8a7d60] dark:text-[#b0a48a]" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">monitoring</span>
+</div>
+<p class="text-xs font-medium tracking-[0.015em]">Insights</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-[#8a7d60] dark:text-[#b0a48a]" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">person</span>
+</div>
+<p class="text-xs font-medium tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>
